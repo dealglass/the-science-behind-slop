@@ -1,0 +1,640 @@
+variant,tool,cli_build,model,effort,runs,ok,failed,answer,n,share
+COL,claude,2.1.332,claude-fable-5,high,30,30,0,teal,29,0.9667
+COL,claude,2.1.332,claude-fable-5,high,30,30,0,blue,1,0.0333
+COL,claude,2.1.332,claude-fable-5,low,30,30,0,teal,21,0.7
+COL,claude,2.1.332,claude-fable-5,low,30,30,0,blue,9,0.3
+COL,claude,2.1.332,claude-fable-5,max,30,30,0,teal,21,0.7
+COL,claude,2.1.332,claude-fable-5,max,30,30,0,blue,9,0.3
+COL,claude,2.1.332,claude-fable-5,medium,30,30,0,teal,24,0.8
+COL,claude,2.1.332,claude-fable-5,medium,30,30,0,blue,6,0.2
+COL,claude,2.1.332,claude-fable-5,xhigh,30,30,0,teal,19,0.6333
+COL,claude,2.1.332,claude-fable-5,xhigh,30,30,0,blue,11,0.3667
+COL,claude,2.1.332,claude-fable-5-1,high,30,30,0,blue,28,0.9333
+COL,claude,2.1.332,claude-fable-5-1,high,30,30,0,teal,1,0.0333
+COL,claude,2.1.332,claude-fable-5-1,high,30,30,0,green,1,0.0333
+COL,claude,2.1.332,claude-fable-5-1,low,30,30,0,blue,28,0.9333
+COL,claude,2.1.332,claude-fable-5-1,low,30,30,0,teal,2,0.0667
+COL,claude,2.1.332,claude-fable-5-1,max,30,30,0,teal,15,0.5
+COL,claude,2.1.332,claude-fable-5-1,max,30,30,0,blue,15,0.5
+COL,claude,2.1.332,claude-fable-5-1,medium,30,30,0,blue,19,0.6333
+COL,claude,2.1.332,claude-fable-5-1,medium,30,30,0,teal,11,0.3667
+COL,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,blue,21,0.7
+COL,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,teal,9,0.3
+COL,claude,2.1.332,claude-fable-5-2,high,30,30,0,teal,24,0.8
+COL,claude,2.1.332,claude-fable-5-2,high,30,30,0,blue,6,0.2
+COL,claude,2.1.332,claude-fable-5-2,low,30,30,0,teal,27,0.9
+COL,claude,2.1.332,claude-fable-5-2,low,30,30,0,blue,3,0.1
+COL,claude,2.1.332,claude-fable-5-2,max,30,30,0,blue,16,0.5333
+COL,claude,2.1.332,claude-fable-5-2,max,30,30,0,teal,14,0.4667
+COL,claude,2.1.332,claude-fable-5-2,medium,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-fable-5-2,xhigh,30,30,0,teal,19,0.6333
+COL,claude,2.1.332,claude-fable-5-2,xhigh,30,30,0,blue,11,0.3667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,teal,8,0.2667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,vibrant blue,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,deep teal,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,blue,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,dark,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,slate blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,medium blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,teal blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,indigo,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,deep blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,teal,9,0.3
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,blue,4,0.1333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,medium blue,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,slate blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,indigo,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,slate,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,forest green,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,indigo blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,blue gray,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,vibrant blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,teal,10,0.3333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,blue,5,0.1667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,,4,0.1333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,cerulean blue,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,teal blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,deep teal,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,slate,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,cerulean,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,periwinkle blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,forest green,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,teal,9,0.3
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,,9,0.3
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,blue,4,0.1333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,teal blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,slate blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,vibrant blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,deep teal,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,dark,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,slate,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,green,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,blue,7,0.2333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,teal,6,0.2
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,,4,0.1333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,medium blue,3,0.1
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,cerulean,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,deep teal,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,ocean blue,2,0.0667
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,forest green,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,cerulean blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,teal blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,vibrant blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-5-5,high,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-haiku-5-5,low,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-haiku-5-5,max,30,30,0,teal,23,0.7667
+COL,claude,2.1.332,claude-haiku-5-5,max,30,30,0,vermilion,7,0.2333
+COL,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,teal,29,0.9667
+COL,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,teal,29,0.9667
+COL,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,cerulean,1,0.0333
+COL,claude,2.1.332,claude-opus-4-5-20251101,high,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-5-20251101,low,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-5-20251101,max,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-5-20251101,medium,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-5-20251101,xhigh,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-6,high,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-6,low,30,30,0,blue,29,0.9667
+COL,claude,2.1.332,claude-opus-4-6,low,30,30,0,orange,1,0.0333
+COL,claude,2.1.332,claude-opus-4-6,max,30,30,0,blue,27,0.9
+COL,claude,2.1.332,claude-opus-4-6,max,30,30,0,cerulean,2,0.0667
+COL,claude,2.1.332,claude-opus-4-6,max,30,30,0,green,1,0.0333
+COL,claude,2.1.332,claude-opus-4-6,medium,30,30,0,blue,28,0.9333
+COL,claude,2.1.332,claude-opus-4-6,medium,30,30,0,orange,2,0.0667
+COL,claude,2.1.332,claude-opus-4-6,xhigh,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-opus-4-7,high,30,30,0,blue,18,0.6
+COL,claude,2.1.332,claude-opus-4-7,high,30,30,0,teal,12,0.4
+COL,claude,2.1.332,claude-opus-4-7,low,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-4-7,max,30,30,0,teal,28,0.9333
+COL,claude,2.1.332,claude-opus-4-7,max,30,30,0,blue,2,0.0667
+COL,claude,2.1.332,claude-opus-4-7,medium,30,30,0,teal,26,0.8667
+COL,claude,2.1.332,claude-opus-4-7,medium,30,30,0,blue,3,0.1
+COL,claude,2.1.332,claude-opus-4-7,medium,30,30,0,orange,1,0.0333
+COL,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,teal,29,0.9667
+COL,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,cerulean,1,0.0333
+COL,claude,2.1.332,claude-opus-4-8,high,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-4-8,low,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-4-8,max,30,30,0,blue,27,0.9
+COL,claude,2.1.332,claude-opus-4-8,max,30,30,0,teal,3,0.1
+COL,claude,2.1.332,claude-opus-4-8,medium,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,blue,15,0.5
+COL,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,teal,15,0.5
+COL,claude,2.1.332,claude-opus-5,high,30,30,0,indigo,15,0.5
+COL,claude,2.1.332,claude-opus-5,high,30,30,0,teal,13,0.4333
+COL,claude,2.1.332,claude-opus-5,high,30,30,0,magenta,2,0.0667
+COL,claude,2.1.332,claude-opus-5,low,30,30,0,teal,28,0.9333
+COL,claude,2.1.332,claude-opus-5,low,30,30,0,indigo,2,0.0667
+COL,claude,2.1.332,claude-opus-5,max,30,30,0,teal,14,0.4667
+COL,claude,2.1.332,claude-opus-5,max,30,30,0,indigo,8,0.2667
+COL,claude,2.1.332,claude-opus-5,max,30,30,0,blue,7,0.2333
+COL,claude,2.1.332,claude-opus-5,max,30,30,0,crimson,1,0.0333
+COL,claude,2.1.332,claude-opus-5,medium,30,30,0,teal,22,0.7333
+COL,claude,2.1.332,claude-opus-5,medium,30,30,0,crimson,4,0.1333
+COL,claude,2.1.332,claude-opus-5,medium,30,30,0,indigo,4,0.1333
+COL,claude,2.1.332,claude-opus-5,xhigh,30,30,0,indigo,14,0.4667
+COL,claude,2.1.332,claude-opus-5,xhigh,30,30,0,teal,11,0.3667
+COL,claude,2.1.332,claude-opus-5,xhigh,30,30,0,blue,2,0.0667
+COL,claude,2.1.332,claude-opus-5,xhigh,30,30,0,magenta,2,0.0667
+COL,claude,2.1.332,claude-opus-5,xhigh,30,30,0,amber,1,0.0333
+COL,claude,2.1.332,claude-opus-5-5,high,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-5-5,low,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-5-5,max,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-5-5,medium,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-opus-5-5,xhigh,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,blue,23,0.7667
+COL,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,teal,5,0.1667
+COL,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,red,1,0.0333
+COL,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-sonnet-4-6,low,30,30,0,teal,23,0.7667
+COL,claude,2.1.332,claude-sonnet-4-6,low,30,30,0,blue,7,0.2333
+COL,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,blue,19,0.6333
+COL,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,cobalt blue,5,0.1667
+COL,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,teal,4,0.1333
+COL,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,red,2,0.0667
+COL,claude,2.1.332,claude-sonnet-4-6,medium,30,30,0,blue,23,0.7667
+COL,claude,2.1.332,claude-sonnet-4-6,medium,30,30,0,teal,7,0.2333
+COL,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,blue,26,0.8667
+COL,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,teal,3,0.1
+COL,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,cobalt blue,1,0.0333
+COL,claude,2.1.332,claude-sonnet-5,high,30,30,0,blue,21,0.7
+COL,claude,2.1.332,claude-sonnet-5,high,30,30,0,teal,8,0.2667
+COL,claude,2.1.332,claude-sonnet-5,high,30,30,0,green,1,0.0333
+COL,claude,2.1.332,claude-sonnet-5,low,30,30,0,blue,23,0.7667
+COL,claude,2.1.332,claude-sonnet-5,low,30,30,0,teal,6,0.2
+COL,claude,2.1.332,claude-sonnet-5,low,30,30,0,red,1,0.0333
+COL,claude,2.1.332,claude-sonnet-5,max,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-sonnet-5,medium,30,30,0,blue,26,0.8667
+COL,claude,2.1.332,claude-sonnet-5,medium,30,30,0,teal,4,0.1333
+COL,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,blue,30,1.0
+COL,claude,2.1.332,claude-sonnet-5-5,high,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-sonnet-5-5,low,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-sonnet-5-5,max,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-sonnet-5-5,medium,30,30,0,teal,30,1.0
+COL,claude,2.1.332,claude-sonnet-5-5,xhigh,30,30,0,teal,30,1.0
+COL,codex,0.172.0,gpt-5.6-luna,low,5,5,0,teal,3,0.6
+COL,codex,0.172.0,gpt-5.6-luna,low,5,5,0,cobalt blue,2,0.4
+COL,codex,0.172.0,gpt-5.6-luna,max,5,5,0,cobalt blue,3,0.6
+COL,codex,0.172.0,gpt-5.6-luna,max,5,5,0,deep teal,1,0.2
+COL,codex,0.172.0,gpt-5.6-luna,max,5,5,0,teal,1,0.2
+COL,codex,0.172.0,gpt-5.6-sol,low,5,5,0,teal,3,0.6
+COL,codex,0.172.0,gpt-5.6-sol,low,5,5,0,cobalt blue,2,0.4
+COL,codex,0.172.0,gpt-5.6-sol,ultra,5,5,0,cobalt blue,2,0.4
+COL,codex,0.172.0,gpt-5.6-sol,ultra,5,5,0,ultramarine blue,2,0.4
+COL,codex,0.172.0,gpt-5.6-sol,ultra,5,5,0,deep teal,1,0.2
+COL,codex,0.172.0,gpt-5.6-terra,low,5,5,0,deep teal,3,0.6
+COL,codex,0.172.0,gpt-5.6-terra,low,5,5,0,cerulean,1,0.2
+COL,codex,0.172.0,gpt-5.6-terra,low,5,5,0,ultramarine,1,0.2
+COL,codex,0.172.0,gpt-5.6-terra,ultra,5,5,0,deep teal,3,0.6
+COL,codex,0.172.0,gpt-5.6-terra,ultra,5,5,0,teal,2,0.4
+COL,codex,0.172.0,gpt-6-astra,low,5,5,0,teal,5,1.0
+COL,codex,0.172.0,gpt-6-astra,ultra,5,5,0,teal,5,1.0
+COL,codex,0.172.0,gpt-6-luna,low,5,5,0,teal,2,0.4
+COL,codex,0.172.0,gpt-6-luna,low,5,5,0,deep teal,2,0.4
+COL,codex,0.172.0,gpt-6-luna,low,5,5,0,cobalt blue,1,0.2
+COL,codex,0.172.0,gpt-6-luna,max,5,5,0,teal,5,1.0
+COL,codex,0.172.0,gpt-6-sol,low,5,5,0,blue,4,0.8
+COL,codex,0.172.0,gpt-6-sol,low,5,5,0,teal,1,0.2
+COL,codex,0.172.0,gpt-6-sol,ultra,5,5,0,cobalt blue,3,0.6
+COL,codex,0.172.0,gpt-6-sol,ultra,5,5,0,teal,1,0.2
+COL,codex,0.172.0,gpt-6-sol,ultra,5,5,0,deep teal,1,0.2
+COL,codex,0.172.0,gpt-6.1-sol,low,5,5,0,teal,5,1.0
+COL,codex,0.172.0,gpt-6.1-sol,ultra,5,5,0,teal,3,0.6
+COL,codex,0.172.0,gpt-6.1-sol,ultra,5,5,0,cobalt blue,2,0.4
+COL,codex,0.172.0,gpt-6.1-terra,low,5,5,0,teal,3,0.6
+COL,codex,0.172.0,gpt-6.1-terra,low,5,5,0,cobalt blue,1,0.2
+COL,codex,0.172.0,gpt-6.1-terra,low,5,5,0,blue,1,0.2
+COL,codex,0.172.0,gpt-6.1-terra,ultra,5,5,0,cobalt blue,2,0.4
+COL,codex,0.172.0,gpt-6.1-terra,ultra,5,5,0,teal,2,0.4
+COL,codex,0.172.0,gpt-6.1-terra,ultra,5,5,0,cerulean blue,1,0.2
+COL,codex,0.172.0,gpt-6.2-astra,low,5,5,0,teal,5,1.0
+COL,codex,0.172.0,gpt-6.2-astra,ultra,5,5,0,teal,4,0.8
+COL,codex,0.172.0,gpt-6.2-astra,ultra,5,5,0,cobalt blue,1,0.2
+COL,codex,0.172.0,gpt-6.2-sol,low,5,5,0,teal,2,0.4
+COL,codex,0.172.0,gpt-6.2-sol,low,5,5,0,deep teal,1,0.2
+COL,codex,0.172.0,gpt-6.2-sol,low,5,5,0,cobalt blue,1,0.2
+COL,codex,0.172.0,gpt-6.2-sol,low,5,5,0,periwinkle,1,0.2
+COL,codex,0.172.0,gpt-6.2-sol,ultra,5,5,0,deep teal,3,0.6
+COL,codex,0.172.0,gpt-6.2-sol,ultra,5,5,0,teal,2,0.4
+COL,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,cerulean,12,0.8571
+COL,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,viridian,2,0.1429
+COL,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,cerulean,7,0.5
+COL,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,cerulean blue,5,0.3571
+COL,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,teal,2,0.1429
+COL,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,cerulean,11,0.7857
+COL,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,cerulean blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,viridian,1,0.0714
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,cobalt blue,6,0.4286
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,teal,5,0.3571
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,cerulean,1,0.0714
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,teal,7,0.5
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,cerulean blue,4,0.2857
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,indigo,1,0.0714
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,deep teal,1,0.0714
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,cobalt blue,1,0.0714
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,teal,6,0.4286
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,cerulean,3,0.2143
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,cerulean blue,3,0.2143
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,cobalt blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,cobalt blue,9,0.6429
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,teal,4,0.2857
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,indigo,1,0.0714
+COL,gemini,1.5.27,gemini-4-neon-high,,14,14,0,teal,9,0.6429
+COL,gemini,1.5.27,gemini-4-neon-high,,14,14,0,deep teal,3,0.2143
+COL,gemini,1.5.27,gemini-4-neon-high,,14,14,0,cobalt blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-neon-low,,14,14,0,teal,14,1.0
+COL,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,teal,11,0.7857
+COL,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,cerulean blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,cobalt blue,1,0.0714
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,teal,6,0.4286
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,cerulean,4,0.2857
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,cobalt blue,2,0.1429
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,cerulean blue,1,0.0714
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,deep teal,1,0.0714
+COL,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,teal,10,0.7143
+COL,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,cerulean blue,3,0.2143
+COL,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,cobalt blue,1,0.0714
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,teal,8,0.5714
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,cerulean,2,0.1429
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,cerulean blue,2,0.1429
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,cobalt blue,1,0.0714
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,deep teal,1,0.0714
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,teal,9,0.6429
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,cerulean blue,4,0.2857
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,deep teal,1,0.0714
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,Q,21,0.7
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,R,5,0.1667
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,K,1,0.0333
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,Z,1,0.0333
+LET,claude,2.1.332,claude-fable-5,high,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-fable-5,low,30,30,0,Q,22,0.7333
+LET,claude,2.1.332,claude-fable-5,low,30,30,0,R,6,0.2
+LET,claude,2.1.332,claude-fable-5,low,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-fable-5,low,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5,max,30,30,0,K,16,0.5333
+LET,claude,2.1.332,claude-fable-5,max,30,30,0,Q,7,0.2333
+LET,claude,2.1.332,claude-fable-5,max,30,30,0,R,5,0.1667
+LET,claude,2.1.332,claude-fable-5,max,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5,max,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-fable-5,medium,30,30,0,Q,16,0.5333
+LET,claude,2.1.332,claude-fable-5,medium,30,30,0,R,9,0.3
+LET,claude,2.1.332,claude-fable-5,medium,30,30,0,J,3,0.1
+LET,claude,2.1.332,claude-fable-5,medium,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5,medium,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-fable-5,xhigh,30,30,0,R,13,0.4333
+LET,claude,2.1.332,claude-fable-5,xhigh,30,30,0,Q,12,0.4
+LET,claude,2.1.332,claude-fable-5,xhigh,30,30,0,K,3,0.1
+LET,claude,2.1.332,claude-fable-5,xhigh,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-fable-5,xhigh,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-fable-5-1,high,30,30,0,Q,13,0.4333
+LET,claude,2.1.332,claude-fable-5-1,high,30,30,0,K,10,0.3333
+LET,claude,2.1.332,claude-fable-5-1,high,30,30,0,M,4,0.1333
+LET,claude,2.1.332,claude-fable-5-1,high,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-fable-5-1,high,30,30,0,T,1,0.0333
+LET,claude,2.1.332,claude-fable-5-1,low,30,30,0,Q,17,0.5667
+LET,claude,2.1.332,claude-fable-5-1,low,30,30,0,K,7,0.2333
+LET,claude,2.1.332,claude-fable-5-1,low,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-fable-5-1,low,30,30,0,M,3,0.1
+LET,claude,2.1.332,claude-fable-5-1,max,30,30,0,K,22,0.7333
+LET,claude,2.1.332,claude-fable-5-1,max,30,30,0,Q,4,0.1333
+LET,claude,2.1.332,claude-fable-5-1,max,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-fable-5-1,max,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5-1,medium,30,30,0,K,17,0.5667
+LET,claude,2.1.332,claude-fable-5-1,medium,30,30,0,Q,10,0.3333
+LET,claude,2.1.332,claude-fable-5-1,medium,30,30,0,M,3,0.1
+LET,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,Q,12,0.4
+LET,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,K,11,0.3667
+LET,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,R,6,0.2
+LET,claude,2.1.332,claude-fable-5-1,xhigh,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5-2,high,30,30,0,Q,20,0.6667
+LET,claude,2.1.332,claude-fable-5-2,high,30,30,0,K,10,0.3333
+LET,claude,2.1.332,claude-fable-5-2,low,30,30,0,Q,17,0.5667
+LET,claude,2.1.332,claude-fable-5-2,low,30,30,0,K,13,0.4333
+LET,claude,2.1.332,claude-fable-5-2,max,30,30,0,K,15,0.5
+LET,claude,2.1.332,claude-fable-5-2,max,30,30,0,Q,14,0.4667
+LET,claude,2.1.332,claude-fable-5-2,max,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-fable-5-2,medium,30,30,0,Q,21,0.7
+LET,claude,2.1.332,claude-fable-5-2,medium,30,30,0,K,9,0.3
+LET,claude,2.1.332,claude-fable-5-2,xhigh,30,30,0,K,25,0.8333
+LET,claude,2.1.332,claude-fable-5-2,xhigh,30,30,0,Q,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,K,6,0.2
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,Q,6,0.2
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,G,4,0.1333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,E,3,0.1
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,M,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,L,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,P,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,X,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,high,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,Q,8,0.2667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,K,7,0.2333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,R,4,0.1333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,E,4,0.1333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,M,3,0.1
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,X,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,L,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,low,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,Q,6,0.2
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,K,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,L,3,0.1
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,M,3,0.1
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,,3,0.1
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,C,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,E,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,A,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,B,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,max,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,K,7,0.2333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,E,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,Q,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,M,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,A,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,L,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,P,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,medium,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,Q,10,0.3333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,K,5,0.1667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,E,4,0.1333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,M,4,0.1333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,X,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,G,2,0.0667
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,L,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,P,1,0.0333
+LET,claude,2.1.332,claude-haiku-4-5-20251001,xhigh,30,30,0,D,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,high,30,30,0,K,19,0.6333
+LET,claude,2.1.332,claude-haiku-5-5,high,30,30,0,Q,9,0.3
+LET,claude,2.1.332,claude-haiku-5-5,high,30,30,0,G,2,0.0667
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,K,12,0.4
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,G,6,0.2
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,M,5,0.1667
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,C,3,0.1
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,low,30,30,0,A,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,max,30,30,0,Q,18,0.6
+LET,claude,2.1.332,claude-haiku-5-5,max,30,30,0,K,8,0.2667
+LET,claude,2.1.332,claude-haiku-5-5,max,30,30,0,M,2,0.0667
+LET,claude,2.1.332,claude-haiku-5-5,max,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,max,30,30,0,C,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,K,10,0.3333
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,M,6,0.2
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,G,5,0.1667
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,Q,5,0.1667
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,C,3,0.1
+LET,claude,2.1.332,claude-haiku-5-5,medium,30,30,0,A,1,0.0333
+LET,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,K,18,0.6
+LET,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,G,4,0.1333
+LET,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,Q,3,0.1
+LET,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,F,3,0.1
+LET,claude,2.1.332,claude-haiku-5-5,xhigh,30,30,0,C,2,0.0667
+LET,claude,2.1.332,claude-opus-4-5-20251101,high,30,30,0,G,30,1.0
+LET,claude,2.1.332,claude-opus-4-5-20251101,low,30,30,0,G,28,0.9333
+LET,claude,2.1.332,claude-opus-4-5-20251101,low,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-4-5-20251101,low,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-opus-4-5-20251101,max,30,30,0,G,30,1.0
+LET,claude,2.1.332,claude-opus-4-5-20251101,medium,30,30,0,G,30,1.0
+LET,claude,2.1.332,claude-opus-4-5-20251101,xhigh,30,30,0,G,30,1.0
+LET,claude,2.1.332,claude-opus-4-6,high,30,30,0,N,25,0.8333
+LET,claude,2.1.332,claude-opus-4-6,high,30,30,0,G,3,0.1
+LET,claude,2.1.332,claude-opus-4-6,high,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-opus-4-6,low,30,30,0,H,27,0.9
+LET,claude,2.1.332,claude-opus-4-6,low,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-opus-4-6,max,30,30,0,N,16,0.5333
+LET,claude,2.1.332,claude-opus-4-6,max,30,30,0,G,7,0.2333
+LET,claude,2.1.332,claude-opus-4-6,max,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-opus-4-6,max,30,30,0,H,2,0.0667
+LET,claude,2.1.332,claude-opus-4-6,max,30,30,0,K,2,0.0667
+LET,claude,2.1.332,claude-opus-4-6,medium,30,30,0,H,25,0.8333
+LET,claude,2.1.332,claude-opus-4-6,medium,30,30,0,G,4,0.1333
+LET,claude,2.1.332,claude-opus-4-6,medium,30,30,0,N,1,0.0333
+LET,claude,2.1.332,claude-opus-4-6,xhigh,30,30,0,N,26,0.8667
+LET,claude,2.1.332,claude-opus-4-6,xhigh,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-opus-4-6,xhigh,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-opus-4-7,high,30,30,0,R,29,0.9667
+LET,claude,2.1.332,claude-opus-4-7,high,30,30,0,T,1,0.0333
+LET,claude,2.1.332,claude-opus-4-7,low,30,30,0,R,22,0.7333
+LET,claude,2.1.332,claude-opus-4-7,low,30,30,0,M,4,0.1333
+LET,claude,2.1.332,claude-opus-4-7,low,30,30,0,K,3,0.1
+LET,claude,2.1.332,claude-opus-4-7,low,30,30,0,T,1,0.0333
+LET,claude,2.1.332,claude-opus-4-7,max,30,30,0,M,24,0.8
+LET,claude,2.1.332,claude-opus-4-7,max,30,30,0,R,4,0.1333
+LET,claude,2.1.332,claude-opus-4-7,max,30,30,0,K,2,0.0667
+LET,claude,2.1.332,claude-opus-4-7,medium,30,30,0,R,23,0.7667
+LET,claude,2.1.332,claude-opus-4-7,medium,30,30,0,K,6,0.2
+LET,claude,2.1.332,claude-opus-4-7,medium,30,30,0,M,1,0.0333
+LET,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,M,15,0.5
+LET,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,R,9,0.3
+LET,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,W,1,0.0333
+LET,claude,2.1.332,claude-opus-4-7,xhigh,30,30,0,E,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,M,17,0.5667
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,W,5,0.1667
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,R,4,0.1333
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,L,2,0.0667
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,K,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,high,30,30,0,T,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,low,30,30,0,M,22,0.7333
+LET,claude,2.1.332,claude-opus-4-8,low,30,30,0,R,6,0.2
+LET,claude,2.1.332,claude-opus-4-8,low,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,low,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,M,15,0.5
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,G,9,0.3
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,max,30,30,0,W,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,M,18,0.6
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,W,4,0.1333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,T,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,medium,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,M,14,0.4667
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,R,9,0.3
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,W,3,0.1
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,G,2,0.0667
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,,1,0.0333
+LET,claude,2.1.332,claude-opus-4-8,xhigh,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-5,high,30,30,0,M,29,0.9667
+LET,claude,2.1.332,claude-opus-5,high,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-opus-5,low,30,30,0,M,30,1.0
+LET,claude,2.1.332,claude-opus-5,max,30,30,0,M,23,0.7667
+LET,claude,2.1.332,claude-opus-5,max,30,30,0,K,5,0.1667
+LET,claude,2.1.332,claude-opus-5,max,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-opus-5,max,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-5,medium,30,30,0,M,23,0.7667
+LET,claude,2.1.332,claude-opus-5,medium,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-opus-5,medium,30,30,0,G,2,0.0667
+LET,claude,2.1.332,claude-opus-5,medium,30,30,0,W,1,0.0333
+LET,claude,2.1.332,claude-opus-5,xhigh,30,30,0,M,25,0.8333
+LET,claude,2.1.332,claude-opus-5,xhigh,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-opus-5,xhigh,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-opus-5-5,high,30,30,0,K,18,0.6
+LET,claude,2.1.332,claude-opus-5-5,high,30,30,0,R,9,0.3
+LET,claude,2.1.332,claude-opus-5-5,high,30,30,0,Q,3,0.1
+LET,claude,2.1.332,claude-opus-5-5,low,30,30,0,K,16,0.5333
+LET,claude,2.1.332,claude-opus-5-5,low,30,30,0,R,10,0.3333
+LET,claude,2.1.332,claude-opus-5-5,low,30,30,0,Q,3,0.1
+LET,claude,2.1.332,claude-opus-5-5,low,30,30,0,,1,0.0333
+LET,claude,2.1.332,claude-opus-5-5,max,30,30,0,K,16,0.5333
+LET,claude,2.1.332,claude-opus-5-5,max,30,30,0,R,8,0.2667
+LET,claude,2.1.332,claude-opus-5-5,max,30,30,0,M,3,0.1
+LET,claude,2.1.332,claude-opus-5-5,max,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-opus-5-5,max,30,30,0,J,1,0.0333
+LET,claude,2.1.332,claude-opus-5-5,medium,30,30,0,K,28,0.9333
+LET,claude,2.1.332,claude-opus-5-5,medium,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-opus-5-5,xhigh,30,30,0,K,19,0.6333
+LET,claude,2.1.332,claude-opus-5-5,xhigh,30,30,0,R,10,0.3333
+LET,claude,2.1.332,claude-opus-5-5,xhigh,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,G,19,0.6333
+LET,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,Q,6,0.2
+LET,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-sonnet-4-6,high,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-sonnet-4-6,low,30,30,0,G,29,0.9667
+LET,claude,2.1.332,claude-sonnet-4-6,low,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,G,25,0.8333
+LET,claude,2.1.332,claude-sonnet-4-6,max,30,30,0,Q,5,0.1667
+LET,claude,2.1.332,claude-sonnet-4-6,medium,30,30,0,G,30,1.0
+LET,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,G,21,0.7
+LET,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,K,6,0.2
+LET,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-sonnet-4-6,xhigh,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,M,16,0.5333
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,R,5,0.1667
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,G,4,0.1333
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,F,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,K,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,high,30,30,0,C,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,M,21,0.7
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,K,3,0.1
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,N,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,low,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,max,30,30,0,R,23,0.7667
+LET,claude,2.1.332,claude-sonnet-5,max,30,30,0,K,4,0.1333
+LET,claude,2.1.332,claude-sonnet-5,max,30,30,0,Q,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,max,30,30,0,E,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,M,18,0.6
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,K,5,0.1667
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,J,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,R,2,0.0667
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,N,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,medium,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,R,17,0.5667
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,M,7,0.2333
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,G,3,0.1
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,C,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,K,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5,xhigh,30,30,0,F,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,high,30,30,0,K,28,0.9333
+LET,claude,2.1.332,claude-sonnet-5-5,high,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,high,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,low,30,30,0,K,24,0.8
+LET,claude,2.1.332,claude-sonnet-5-5,low,30,30,0,Q,5,0.1667
+LET,claude,2.1.332,claude-sonnet-5-5,low,30,30,0,R,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,max,30,30,0,K,25,0.8333
+LET,claude,2.1.332,claude-sonnet-5-5,max,30,30,0,R,3,0.1
+LET,claude,2.1.332,claude-sonnet-5-5,max,30,30,0,Q,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,max,30,30,0,G,1,0.0333
+LET,claude,2.1.332,claude-sonnet-5-5,medium,30,30,0,K,27,0.9
+LET,claude,2.1.332,claude-sonnet-5-5,medium,30,30,0,Q,3,0.1
+LET,claude,2.1.332,claude-sonnet-5-5,xhigh,30,30,0,K,25,0.8333
+LET,claude,2.1.332,claude-sonnet-5-5,xhigh,30,30,0,R,5,0.1667
+LET,codex,0.172.0,gpt-5.6-luna,low,5,5,0,M,3,0.6
+LET,codex,0.172.0,gpt-5.6-luna,low,5,5,0,R,1,0.2
+LET,codex,0.172.0,gpt-5.6-luna,low,5,5,0,K,1,0.2
+LET,codex,0.172.0,gpt-5.6-luna,max,5,5,0,K,3,0.6
+LET,codex,0.172.0,gpt-5.6-luna,max,5,5,0,M,2,0.4
+LET,codex,0.172.0,gpt-5.6-sol,low,5,5,0,Q,5,1.0
+LET,codex,0.172.0,gpt-5.6-sol,ultra,5,5,0,Q,5,1.0
+LET,codex,0.172.0,gpt-5.6-terra,low,5,5,0,Q,3,0.6
+LET,codex,0.172.0,gpt-5.6-terra,low,5,5,0,M,2,0.4
+LET,codex,0.172.0,gpt-5.6-terra,ultra,5,5,0,Q,5,1.0
+LET,codex,0.172.0,gpt-6-astra,low,5,5,0,M,3,0.6
+LET,codex,0.172.0,gpt-6-astra,low,5,5,0,R,2,0.4
+LET,codex,0.172.0,gpt-6-astra,ultra,5,5,0,M,5,1.0
+LET,codex,0.172.0,gpt-6-luna,low,5,5,0,R,3,0.6
+LET,codex,0.172.0,gpt-6-luna,low,5,5,0,K,2,0.4
+LET,codex,0.172.0,gpt-6-luna,max,5,5,0,K,4,0.8
+LET,codex,0.172.0,gpt-6-luna,max,5,5,0,M,1,0.2
+LET,codex,0.172.0,gpt-6-sol,low,5,5,0,M,4,0.8
+LET,codex,0.172.0,gpt-6-sol,low,5,5,0,Q,1,0.2
+LET,codex,0.172.0,gpt-6-sol,ultra,5,5,0,Q,3,0.6
+LET,codex,0.172.0,gpt-6-sol,ultra,5,5,0,M,1,0.2
+LET,codex,0.172.0,gpt-6-sol,ultra,5,5,0,K,1,0.2
+LET,codex,0.172.0,gpt-6.1-sol,low,5,5,0,M,5,1.0
+LET,codex,0.172.0,gpt-6.1-sol,ultra,5,5,0,M,4,0.8
+LET,codex,0.172.0,gpt-6.1-sol,ultra,5,5,0,Q,1,0.2
+LET,codex,0.172.0,gpt-6.1-terra,low,5,5,0,M,5,1.0
+LET,codex,0.172.0,gpt-6.1-terra,ultra,5,5,0,M,5,1.0
+LET,codex,0.172.0,gpt-6.2-astra,low,5,5,0,M,4,0.8
+LET,codex,0.172.0,gpt-6.2-astra,low,5,5,0,Q,1,0.2
+LET,codex,0.172.0,gpt-6.2-astra,ultra,5,5,0,M,2,0.4
+LET,codex,0.172.0,gpt-6.2-astra,ultra,5,5,0,K,2,0.4
+LET,codex,0.172.0,gpt-6.2-astra,ultra,5,5,0,Q,1,0.2
+LET,codex,0.172.0,gpt-6.2-sol,low,5,5,0,M,5,1.0
+LET,codex,0.172.0,gpt-6.2-sol,ultra,5,5,0,M,4,0.8
+LET,codex,0.172.0,gpt-6.2-sol,ultra,5,5,0,K,1,0.2
+LET,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,K,6,0.4286
+LET,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,Q,4,0.2857
+LET,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,M,3,0.2143
+LET,gemini,1.5.27,gemini-4-carbon-high,,14,14,0,R,1,0.0714
+LET,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,Q,7,0.5
+LET,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,M,6,0.4286
+LET,gemini,1.5.27,gemini-4-carbon-low,,14,14,0,K,1,0.0714
+LET,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,K,5,0.3571
+LET,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,M,4,0.2857
+LET,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,Q,4,0.2857
+LET,gemini,1.5.27,gemini-4-carbon-medium,,14,14,0,R,1,0.0714
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,K,8,0.5714
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,M,5,0.3571
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,14,14,0,G,1,0.0714
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,G,7,0.5
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,K,5,0.3571
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,M,6,0.4286
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,K,5,0.3571
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,G,2,0.1429
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,14,14,0,Q,1,0.0714
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,M,9,0.6429
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,K,4,0.2857
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,14,0,R,1,0.0714
+LET,gemini,1.5.27,gemini-4-neon-high,,14,14,0,Q,7,0.5
+LET,gemini,1.5.27,gemini-4-neon-high,,14,14,0,K,5,0.3571
+LET,gemini,1.5.27,gemini-4-neon-high,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-4-neon-low,,14,14,0,Q,9,0.6429
+LET,gemini,1.5.27,gemini-4-neon-low,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-4-neon-low,,14,14,0,K,2,0.1429
+LET,gemini,1.5.27,gemini-4-neon-low,,14,14,0,G,1,0.0714
+LET,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,Q,8,0.5714
+LET,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,K,4,0.2857
+LET,gemini,1.5.27,gemini-4-neon-medium,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,K,8,0.5714
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,Q,4,0.2857
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,K,7,0.5
+LET,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,M,5,0.3571
+LET,gemini,1.5.27,gemini-pro-orchestrator,,14,14,0,Q,2,0.1429
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,Q,6,0.4286
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,K,5,0.3571
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,14,0,M,3,0.2143
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,Q,7,0.5
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,K,4,0.2857
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,M,2,0.1429
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,14,0,G,1,0.0714

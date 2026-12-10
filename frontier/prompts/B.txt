@@ -1,0 +1,1 @@
+Draw an integer $n \in \{1, \dots, 10\}$.

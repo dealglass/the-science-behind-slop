@@ -1,0 +1,1 @@
+[{"name": "think-final", "repo": "allenai/Olmo-3-7B-Think", "stage": "6 RL", "think": true, "chat_own": true, "n": 100, "n_default": 100, "prompt": "Draw an integer $n$ uniformly at random from $\\{1, \\dots, 10\\}$.", "answers": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "variant": "B2", "max_tokens": 512}]

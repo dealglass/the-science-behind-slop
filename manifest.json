@@ -1,0 +1,276 @@
+[
+ {
+  "name": "pre-0",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step0",
+  "stage": "1 pretraining",
+  "step": 0
+ },
+ {
+  "name": "pre-1000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step1000",
+  "stage": "1 pretraining",
+  "step": 1000
+ },
+ {
+  "name": "pre-5000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step5000",
+  "stage": "1 pretraining",
+  "step": 5000
+ },
+ {
+  "name": "pre-20000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step20000",
+  "stage": "1 pretraining",
+  "step": 20000
+ },
+ {
+  "name": "pre-100000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step100000",
+  "stage": "1 pretraining",
+  "step": 100000
+ },
+ {
+  "name": "pre-300000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step300000",
+  "stage": "1 pretraining",
+  "step": 300000
+ },
+ {
+  "name": "pre-700000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step700000",
+  "stage": "1 pretraining",
+  "step": 700000
+ },
+ {
+  "name": "pre-1000000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step1000000",
+  "stage": "1 pretraining",
+  "step": 1000000
+ },
+ {
+  "name": "pre-1413814",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage1-step1413814",
+  "stage": "1 pretraining",
+  "step": 1413814
+ },
+ {
+  "name": "mid-5000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage2-step5000",
+  "stage": "2 mid-training",
+  "step": 5000
+ },
+ {
+  "name": "mid-15000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage2-step15000",
+  "stage": "2 mid-training",
+  "step": 15000
+ },
+ {
+  "name": "mid-30000",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage2-step30000",
+  "stage": "2 mid-training",
+  "step": 30000
+ },
+ {
+  "name": "mid-47684",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage2-step47684",
+  "stage": "2 mid-training",
+  "step": 47684
+ },
+ {
+  "name": "long-11921",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "stage3-step11921",
+  "stage": "3 long context",
+  "step": 11921
+ },
+ {
+  "name": "base-main",
+  "repo": "allenai/Olmo-3-1025-7B",
+  "rev": "main",
+  "stage": "3 long context",
+  "step": -1
+ },
+ {
+  "name": "instruct-sft",
+  "repo": "allenai/Olmo-3-7B-Instruct-SFT",
+  "stage": "4 SFT"
+ },
+ {
+  "name": "instruct-dpo",
+  "repo": "allenai/Olmo-3-7B-Instruct-DPO",
+  "stage": "5 DPO"
+ },
+ {
+  "name": "instruct-rl-050",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_050",
+  "stage": "6 RL",
+  "step": 50
+ },
+ {
+  "name": "instruct-rl-100",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_100",
+  "stage": "6 RL",
+  "step": 100
+ },
+ {
+  "name": "instruct-rl-150",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_150",
+  "stage": "6 RL",
+  "step": 150
+ },
+ {
+  "name": "instruct-rl-200",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_200",
+  "stage": "6 RL",
+  "step": 200
+ },
+ {
+  "name": "instruct-rl-250",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_250",
+  "stage": "6 RL",
+  "step": 250
+ },
+ {
+  "name": "instruct-rl-300",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_300",
+  "stage": "6 RL",
+  "step": 300
+ },
+ {
+  "name": "instruct-rl-350",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_350",
+  "stage": "6 RL",
+  "step": 350
+ },
+ {
+  "name": "instruct-rl-400",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "rev": "step_400",
+  "stage": "6 RL",
+  "step": 400
+ },
+ {
+  "name": "instruct-final",
+  "repo": "allenai/Olmo-3-7B-Instruct",
+  "stage": "6 RL",
+  "step": 1000000
+ },
+ {
+  "name": "think-sft",
+  "repo": "allenai/Olmo-3-7B-Think-SFT",
+  "stage": "4 SFT",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "think-dpo",
+  "repo": "allenai/Olmo-3-7B-Think-DPO",
+  "stage": "5 DPO",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "think-final",
+  "repo": "allenai/Olmo-3-7B-Think",
+  "stage": "6 RL",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-math",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Math",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-code",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Code",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-if",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-IF",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-general",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-General",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-mix-100",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "rev": "step_100",
+  "stage": "RL-Zero",
+  "step": 100,
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-mix-500",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "rev": "step_500",
+  "stage": "RL-Zero",
+  "step": 500,
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ },
+ {
+  "name": "rlzero-mix",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100
+ }
+]

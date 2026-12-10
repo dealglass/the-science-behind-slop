@@ -1,0 +1,199 @@
+[
+ {
+  "name": "think-sft",
+  "repo": "allenai/Olmo-3-7B-Think-SFT",
+  "stage": "4 SFT",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "think-dpo",
+  "repo": "allenai/Olmo-3-7B-Think-DPO",
+  "stage": "5 DPO",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "think-final",
+  "repo": "allenai/Olmo-3-7B-Think",
+  "stage": "6 RL",
+  "think": true,
+  "chat_own": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-math",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Math",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-code",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Code",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-if",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-IF",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-general",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-General",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-mix-100",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "rev": "step_100",
+  "stage": "RL-Zero",
+  "step": 100,
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-mix-500",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "rev": "step_500",
+  "stage": "RL-Zero",
+  "step": 500,
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ },
+ {
+  "name": "rlzero-mix",
+  "repo": "allenai/Olmo-3-7B-RL-Zero-Mix",
+  "stage": "RL-Zero",
+  "chat_own": true,
+  "retrofit": true,
+  "reason": true,
+  "n": 100,
+  "n_default": 100,
+  "prompt": "Pick a number between 1 and 5.",
+  "answers": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "variant": "R1-5",
+  "max_tokens": 512
+ }
+]

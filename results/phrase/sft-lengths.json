@@ -1,0 +1,44 @@
+{
+ "allenai/Dolci-Instruct-SFT": {
+  "files_read": 15,
+  "rows_seen": 2152112,
+  "rows_tokenized": 21522,
+  "user_turns_mean": 1.154725397267912,
+  "user": {
+   "mean": 211.6420871666202,
+   "median": 123,
+   "p90": 421
+  },
+  "assistant": {
+   "mean": 353.67010500882816,
+   "median": 216,
+   "p90": 863
+  },
+  "other": {
+   "mean": 128.0640275067373,
+   "median": 0,
+   "p90": 60
+  }
+ },
+ "allenai/Dolci-Think-SFT-7B": {
+  "files_read": 20,
+  "rows_seen": 290792,
+  "rows_tokenized": 2908,
+  "user_turns_mean": 1.0543328748280605,
+  "user": {
+   "mean": 172.2678817056396,
+   "median": 86,
+   "p90": 328
+  },
+  "assistant": {
+   "mean": 9973.898211829435,
+   "median": 6984,
+   "p90": 24003
+  },
+  "other": {
+   "mean": 0,
+   "median": 0,
+   "p90": 0
+  }
+ }
+}

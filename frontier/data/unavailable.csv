@@ -1,0 +1,12 @@
+tool,model,effort,status,evidence
+claude,claude-sonnet-4-5-20250929,low,"model not available: CLI 2.1.332 and 2.1.337 return ""There's an issue with the selected model""",unavailable/claude-sonnet-4-5-20250929.low.1.jsonl
+claude,claude-sonnet-4-5-20250929,medium,"model not available: CLI 2.1.332 and 2.1.337 return ""There's an issue with the selected model""",unavailable/claude-sonnet-4-5-20250929.low.1.jsonl
+claude,claude-sonnet-4-5-20250929,high,"model not available: CLI 2.1.332 and 2.1.337 return ""There's an issue with the selected model""",unavailable/claude-sonnet-4-5-20250929.low.1.jsonl
+claude,claude-sonnet-4-5-20250929,xhigh,"model not available: CLI 2.1.332 and 2.1.337 return ""There's an issue with the selected model""",unavailable/claude-sonnet-4-5-20250929.low.1.jsonl
+claude,claude-sonnet-4-5-20250929,max,"model not available: CLI 2.1.332 and 2.1.337 return ""There's an issue with the selected model""",unavailable/claude-sonnet-4-5-20250929.low.1.jsonl
+gemini,gemini-3.8-flash-low,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-3.8-flash-low.B.ndjson
+gemini,gemini-3.8-flash-medium,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-3.8-flash-low.B.ndjson
+gemini,gemini-3.8-flash-high,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-3.8-flash-low.B.ndjson
+gemini,gemini-4-argon-low,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-4-argon-low.B.ndjson
+gemini,gemini-4-argon-medium,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-4-argon-low.B.ndjson
+gemini,gemini-4-argon-high,,"model not available: agy 1.5.24 does not list it and returns ""not recognized as a known model""",unavailable/gemini-4-argon-low.B.ndjson
