@@ -74,7 +74,7 @@ Two ways to state a probability appear in the files. Read the note in each row o
 |---|---|
 | `data/runs-100.csv` | One row per run of the first study, 11,500 rows: `tool, command, model, effort, run, number, answer_text`. 115 settings, 100 runs each. Prompt A. November 25 and 26, 2026. |
 | `data/by_setting-100.csv`, `data/summary-100.json` | Counts per setting and per tool for the same runs. |
-| `data/runs-wordings.csv` | One row per run of the second study, 17,272 rows: `variant, tool, cli_build, model, effort, run, status, answer, ambiguous, tool_called, tool_refused, tool_ran, tool_names, ran_commands, response`. `variant` is A, B, B2, C (numbers), COL (color) or LET (letter). 30 runs per setting for numbers. December 2026. |
+| `data/runs-wordings.csv` | One row per run of the second study, 18,720 rows: `variant, tool, cli_build, model, effort, run, status, answer, ambiguous, tool_called, tool_refused, tool_ran, tool_names, ran_commands, response`. `variant` is A, B, B2, C (numbers), COL (color) or LET (letter). 30 runs per setting, for numbers, colors and letters. December 2026. |
 | `data/shares.csv` | Per setting and number wording: runs, the count and the share of each answer 1 to 10, replies with no number. |
 | `data/shares_cat.csv` | Per setting, for colors and letters: the count and the share of each answer. |
 | `data/unavailable.csv` | Settings that the tools did not offer in the second study, with the error. |

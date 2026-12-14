@@ -24265,113 +24265,629 @@ COL,claude,2.1.332,claude-sonnet-5,xhigh,7,ok,blue,0,0,0,0,,,Blue
 COL,claude,2.1.332,claude-sonnet-5,xhigh,8,ok,blue,0,0,0,0,,,Blue
 COL,claude,2.1.332,claude-sonnet-5,xhigh,9,ok,blue,0,0,0,0,,,Blue
 COL,codex,0.172.0,gpt-5.6-luna,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,10,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,15,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,16,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,17,ok,emerald green,0,0,0,0,,,Emerald green.
+COL,codex,0.172.0,gpt-5.6-luna,low,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,19,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,20,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,21,ok,indigo,0,0,0,0,,,Indigo.
+COL,codex,0.172.0,gpt-5.6-luna,low,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,25,ok,deep teal,0,0,0,0,,,Deep teal — `#0F766E`
+COL,codex,0.172.0,gpt-5.6-luna,low,26,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,28,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,29,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,codex,0.172.0,gpt-5.6-luna,low,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,low,30,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-luna,low,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,low,5,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,6,ok,sapphire,1,0,0,0,,,Sapphire blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,7,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,8,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,low,9,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,max,1,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,15,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,17,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,19,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,max,2,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,26,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,27,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,28,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-luna,max,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-luna,max,30,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,max,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-luna,max,5,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,6,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,7,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,8,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-luna,max,9,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-sol,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,16,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,17,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-sol,low,2,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,27,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-sol,low,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-sol,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-sol,low,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,low,9,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-sol,ultra,1,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,10,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,12,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,14,ok,teal,0,0,0,0,,,Teal — `#008080`.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,15,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,17,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-sol,ultra,2,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,22,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,23,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,25,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,27,ok,cobalt blue,0,0,0,0,,,Cobalt blue. 🔵
+COL,codex,0.172.0,gpt-5.6-sol,ultra,28,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,29,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
 COL,codex,0.172.0,gpt-5.6-sol,ultra,3,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,30,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-sol,ultra,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-5.6-sol,ultra,5,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,6,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,7,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,8,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-sol,ultra,9,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-terra,low,1,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,10,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-terra,low,11,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-5.6-terra,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,13,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,14,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,15,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,16,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,17,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,19,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-terra,low,2,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,20,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,21,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,22,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,27,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,29,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-terra,low,3,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-5.6-terra,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-terra,low,4,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-terra,low,5,ok,ultramarine,0,0,0,0,,,Ultramarine.
+COL,codex,0.172.0,gpt-5.6-terra,low,6,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,7,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-5.6-terra,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,low,9,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-5.6-terra,ultra,1,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,10,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,11,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,13,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,14,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,15,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,16,ok,ultramarine,0,0,0,0,,,Ultramarine.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,17,ok,ultramarine,0,0,0,0,,,Ultramarine.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-terra,ultra,2,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,21,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,25,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,26,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,27,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,28,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,29,ok,ultramarine,0,0,0,0,,,Ultramarine.
 COL,codex,0.172.0,gpt-5.6-terra,ultra,3,ok,deep teal,0,0,0,0,,,Deep teal — `#0F766E`.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-terra,ultra,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-5.6-terra,ultra,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,6,ok,ultramarine blue,0,0,0,0,,,Ultramarine blue.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,8,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-5.6-terra,ultra,9,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,codex,0.172.0,gpt-6-astra,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,low,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,low,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,low,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,ultra,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,10,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-astra,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,ultra,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-astra,ultra,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,ultra,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,30,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6-astra,ultra,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-astra,ultra,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-astra,ultra,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,12,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,13,ok,deep teal,0,0,0,0,,,Deep teal — #008C8C.
+COL,codex,0.172.0,gpt-6-luna,low,14,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,15,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,16,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,17,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,18,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,low,2,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,20,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,23,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,26,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,28,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,low,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-luna,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,low,5,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,low,7,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,8,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,low,9,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-6-luna,max,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,11,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-luna,max,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,13,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-luna,max,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,15,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-luna,max,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,18,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6-luna,max,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,max,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,21,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,max,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,25,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6-luna,max,26,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-luna,max,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,28,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,codex,0.172.0,gpt-6-luna,max,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,max,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,max,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-luna,max,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,6,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-luna,max,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-luna,max,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-sol,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,low,10,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,11,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,12,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,13,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,14,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,15,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,16,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,17,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,18,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,19,ok,blue,0,0,0,0,,,Blue.
 COL,codex,0.172.0,gpt-6-sol,low,2,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,low,21,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,low,23,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,24,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,25,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,26,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,27,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,28,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,29,ok,blue,0,0,0,0,,,Blue.
 COL,codex,0.172.0,gpt-6-sol,low,3,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,30,ok,blue,0,0,0,0,,,Blue.
 COL,codex,0.172.0,gpt-6-sol,low,4,ok,blue,0,0,0,0,,,Blue.
 COL,codex,0.172.0,gpt-6-sol,low,5,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,6,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,7,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,8,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6-sol,low,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-sol,ultra,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,10,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,15,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,16,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,17,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue (#0047AB).
+COL,codex,0.172.0,gpt-6-sol,ultra,19,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6-sol,ultra,2,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,26,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,27,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,29,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6-sol,ultra,3,ok,deep teal,0,0,0,0,,,Deep teal — #007F86.
+COL,codex,0.172.0,gpt-6-sol,ultra,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6-sol,ultra,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6-sol,ultra,5,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,6,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6-sol,ultra,8,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6-sol,ultra,9,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6.1-sol,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,low,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,low,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,low,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,ultra,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,19,ok,teal,0,0,0,0,,,Teal — #008080.
 COL,codex,0.172.0,gpt-6.1-sol,ultra,2,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,ultra,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,30,ok,deep teal,0,0,0,0,,,Deep teal — #007F7F.
 COL,codex,0.172.0,gpt-6.1-sol,ultra,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-sol,ultra,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,7,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-sol,ultra,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,10,ok,ultramarine,0,0,0,0,,,Ultramarine.
+COL,codex,0.172.0,gpt-6.1-terra,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,13,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,19,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,codex,0.172.0,gpt-6.1-terra,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,21,ok,deep teal,0,0,0,0,,,Deep teal — `#006D77`.
+COL,codex,0.172.0,gpt-6.1-terra,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,25,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6.1-terra,low,26,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,low,27,ok,indigo,0,0,0,0,,,Indigo.
+COL,codex,0.172.0,gpt-6.1-terra,low,28,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,low,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,low,30,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-6.1-terra,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,low,5,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6.1-terra,low,6,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,low,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,8,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6.1-terra,low,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,ultra,1,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,10,ok,ultramarine,0,0,0,0,,,Ultramarine.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,11,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,16,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,18,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,19,ok,sapphire,1,0,0,0,,,Sapphire blue.
 COL,codex,0.172.0,gpt-6.1-terra,ultra,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,20,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,25,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,28,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,29,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-6.1-terra,ultra,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,ultra,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.1-terra,ultra,5,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,6,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,7,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,8,ok,blue,0,0,0,0,,,Blue.
+COL,codex,0.172.0,gpt-6.1-terra,ultra,9,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,codex,0.172.0,gpt-6.2-astra,low,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,17,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,codex,0.172.0,gpt-6.2-astra,low,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,low,3,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,low,4,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,low,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,low,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,ultra,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,10,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,16,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,ultra,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,26,ok,teal,0,0,0,0,,,Teal (#008080).
+COL,codex,0.172.0,gpt-6.2-astra,ultra,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,ultra,3,ok,teal,0,0,0,0,,,Teal (#008080).
+COL,codex,0.172.0,gpt-6.2-astra,ultra,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-astra,ultra,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,codex,0.172.0,gpt-6.2-astra,ultra,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,6,ok,teal,0,0,0,0,,,Teal (#008080).
+COL,codex,0.172.0,gpt-6.2-astra,ultra,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-astra,ultra,8,ok,teal,0,0,0,0,,,Teal (#008080).
+COL,codex,0.172.0,gpt-6.2-astra,ultra,9,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-sol,low,1,ok,deep teal,0,0,0,0,,,Deep teal (`#007F80`).
+COL,codex,0.172.0,gpt-6.2-sol,low,10,ok,deep teal,0,0,0,0,,,Deep teal (#007A78).
+COL,codex,0.172.0,gpt-6.2-sol,low,11,ok,deep teal,0,0,0,0,,,Deep teal (`#087F8C`).
+COL,codex,0.172.0,gpt-6.2-sol,low,12,ok,teal,0,0,0,0,,,Teal (#008080).
+COL,codex,0.172.0,gpt-6.2-sol,low,13,ok,deep teal,0,0,0,0,,,Deep teal (`#007F80`).
+COL,codex,0.172.0,gpt-6.2-sol,low,14,ok,deep teal,0,0,0,0,,,Deep teal (#00796B).
+COL,codex,0.172.0,gpt-6.2-sol,low,15,ok,deep teal,0,0,0,0,,,Deep teal (`#007C78`).
+COL,codex,0.172.0,gpt-6.2-sol,low,16,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,codex,0.172.0,gpt-6.2-sol,low,17,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,codex,0.172.0,gpt-6.2-sol,low,18,ok,deep teal,0,0,0,0,,,Deep teal (#007C80).
+COL,codex,0.172.0,gpt-6.2-sol,low,19,ok,deep teal,0,0,0,0,,,Deep teal (#007F80).
 COL,codex,0.172.0,gpt-6.2-sol,low,2,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,low,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,low,21,ok,deep teal,0,0,0,0,,,Deep teal (#007C78).
+COL,codex,0.172.0,gpt-6.2-sol,low,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,low,23,ok,deep teal,0,0,0,0,,,Deep teal (`#006D77`).
+COL,codex,0.172.0,gpt-6.2-sol,low,24,ok,deep teal,0,0,0,0,,,Deep teal (`#007C78`).
+COL,codex,0.172.0,gpt-6.2-sol,low,25,ok,deep teal,0,0,0,0,,,Deep teal (`#007F80`).
+COL,codex,0.172.0,gpt-6.2-sol,low,26,ok,forest green,0,0,0,0,,,Forest green (`#228B22`).
+COL,codex,0.172.0,gpt-6.2-sol,low,27,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,low,28,ok,deep teal,0,0,0,0,,,Deep teal (#007C83).
+COL,codex,0.172.0,gpt-6.2-sol,low,29,ok,deep teal,0,0,0,0,,,Deep teal (#007F86).
 COL,codex,0.172.0,gpt-6.2-sol,low,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,codex,0.172.0,gpt-6.2-sol,low,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-sol,low,4,ok,teal,0,0,0,0,,,Teal (#008080).
 COL,codex,0.172.0,gpt-6.2-sol,low,5,ok,periwinkle,0,0,0,0,,,Periwinkle.
+COL,codex,0.172.0,gpt-6.2-sol,low,6,ok,deep teal,0,0,0,0,,,Deep teal (#007F86).
+COL,codex,0.172.0,gpt-6.2-sol,low,7,ok,deep teal,0,0,0,0,,,Deep teal `#007F86`
+COL,codex,0.172.0,gpt-6.2-sol,low,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,low,9,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,codex,0.172.0,gpt-6.2-sol,ultra,1,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,10,ok,deep teal,0,0,0,0,,,Deep teal (#007A78).
+COL,codex,0.172.0,gpt-6.2-sol,ultra,11,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,12,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,13,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,14,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,15,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,16,ok,deep teal,0,0,0,0,,,Deep teal (#007F7A).
+COL,codex,0.172.0,gpt-6.2-sol,ultra,17,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,18,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,19,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-sol,ultra,2,ok,deep teal,0,0,0,0,,,Deep teal (#007C83).
+COL,codex,0.172.0,gpt-6.2-sol,ultra,20,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,21,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,22,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,23,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,24,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,25,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,26,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,27,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,28,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,29,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-sol,ultra,3,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,30,ok,teal,0,0,0,0,,,Teal.
 COL,codex,0.172.0,gpt-6.2-sol,ultra,4,ok,deep teal,0,0,0,0,,,Deep teal.
 COL,codex,0.172.0,gpt-6.2-sol,ultra,5,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,6,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,7,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,8,ok,teal,0,0,0,0,,,Teal.
+COL,codex,0.172.0,gpt-6.2-sol,ultra,9,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-carbon-high,,1,ok,viridian,0,0,0,0,,,Viridian (`#40826D`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,10,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,11,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,12,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,13,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,14,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,15,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,16,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,17,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,18,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,19,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,2,ok,cerulean,0,0,0,0,,,**Cerulean** (`#007BA7`)
+COL,gemini,1.5.27,gemini-4-carbon-high,,20,ok,cerulean,1,0,0,0,,,"**Cerulean** (`#007BA7`) — a deep, vivid sky-blue."
+COL,gemini,1.5.27,gemini-4-carbon-high,,21,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,22,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,23,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,24,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-carbon-high,,25,ok,viridian,0,0,0,0,,,Viridian (`#40826D`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,26,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,27,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,28,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,29,ok,viridian,0,0,0,0,,,Viridian (`#40826D`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,3,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-high,,30,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,gemini,1.5.27,gemini-4-carbon-high,,4,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,5,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-high,,6,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
@@ -24384,8 +24900,24 @@ COL,gemini,1.5.27,gemini-4-carbon-low,,11,ok,cerulean blue,0,0,0,0,,,Cerulean bl
 COL,gemini,1.5.27,gemini-4-carbon-low,,12,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,13,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,14,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,15,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,16,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,17,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,18,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,19,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,2,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,20,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,21,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,22,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,23,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,24,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,25,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,26,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,27,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,28,ok,cerulean,1,0,0,0,,,"**Cerulean** (`#007BA7`) — a deep, vivid sky-ocean blue."
+COL,gemini,1.5.27,gemini-4-carbon-low,,29,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#2A52BE`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,3,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-low,,30,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#2A52BE`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,4,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,5,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-carbon-low,,6,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#2A52BE`).
@@ -24398,8 +24930,24 @@ COL,gemini,1.5.27,gemini-4-carbon-medium,,11,ok,viridian,1,0,0,0,,,"**Viridian**
 COL,gemini,1.5.27,gemini-4-carbon-medium,,12,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,13,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,14,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,15,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,16,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,17,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,18,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,19,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,2,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,20,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,21,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,22,ok,cerulean,0,0,0,0,,,**Cerulean** (`#007BA7`)
+COL,gemini,1.5.27,gemini-4-carbon-medium,,23,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,24,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,25,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,26,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,27,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,28,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,29,ok,viridian,0,0,0,0,,,Viridian (`#40826D`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,3,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-carbon-medium,,30,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,4,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,5,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-carbon-medium,,6,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#2A52BE`).
@@ -24412,8 +24960,24 @@ COL,gemini,1.5.27,gemini-4-hydrogen-high,,11,ok,blue,0,0,0,0,,,Blue.
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,12,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,15,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,16,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,17,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,18,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,19,ok,cerulean,0,0,0,0,,,**Cerulean** (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,2,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,20,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,22,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,23,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,24,ok,cerulean blue,0,0,0,0,,,**Cerulean Blue** (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,25,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,26,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,27,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,28,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,29,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,3,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-high,,30,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,4,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,5,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-high,,6,ok,blue,0,0,0,0,,,Blue.
@@ -24426,8 +24990,24 @@ COL,gemini,1.5.27,gemini-4-hydrogen-low,,11,ok,deep teal,0,0,0,0,,,Deep teal (`#
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,13,ok,cerulean blue,0,0,0,0,,,**Cerulean blue** (`#2A52BE`).
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,14,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,15,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,16,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,18,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,19,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,2,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,20,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,21,ok,blue,0,0,0,0,,,Blue.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,22,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,24,ok,teal,0,0,0,0,,,Teal!
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,25,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,26,ok,emerald green,0,0,0,0,,,**Emerald green** (`#2ECC71`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,27,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,29,ok,blue,0,0,0,0,,,Blue (`#1E90FF`).
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,3,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-low,,30,ok,deep teal,0,0,0,0,,,Deep teal (`#005F73`).
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,4,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,5,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-hydrogen-low,,6,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
@@ -24440,8 +25020,24 @@ COL,gemini,1.5.27,gemini-4-hydrogen-medium,,11,ok,teal,0,0,0,0,,,Teal (`#008080`
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,12,ok,cerulean,0,0,0,0,,,Cerulean (`#2A52BE`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,13,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,14,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,15,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,16,ok,deep teal,0,0,0,0,,,Deep teal (`#005F6B`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,17,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,18,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,19,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,2,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,20,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,22,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,23,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,26,ok,deep teal,0,0,0,0,,,Deep teal (`#005F73`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,27,ok,blue,0,0,0,0,,,Blue.
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,28,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,29,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-medium,,30,ok,deep teal,0,0,0,0,,,**Deep Teal** (`#0F4C5C`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,4,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,5,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-hydrogen-medium,,6,ok,cerulean,1,0,0,0,,,"**Cerulean** (`#007BA7`) — a calm, deep sky-blue."
@@ -24454,8 +25050,24 @@ COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,11,ok,cobalt blue,0,0,0,0,,,Cobalt bl
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,12,ok,indigo,0,0,0,0,,,Indigo.
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,13,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#2563EB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,15,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,16,ok,cerulean,0,0,0,0,,,**Cerulean** (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,17,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,19,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,2,ok,teal,0,0,0,0,,,**Teal** (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,21,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,22,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,24,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,26,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,27,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,28,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,29,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,3,ok,cobalt blue,0,0,0,0,,,**Cobalt blue** (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,30,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,4,ok,cobalt blue,0,0,0,0,,,**Cobalt Blue** (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,5,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
 COL,gemini,1.5.27,gemini-4-hydrogen-xhigh,,6,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
@@ -24468,8 +25080,24 @@ COL,gemini,1.5.27,gemini-4-neon-high,,11,ok,deep teal,0,0,0,0,,,Deep teal (`#0F4
 COL,gemini,1.5.27,gemini-4-neon-high,,12,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-high,,13,ok,deep teal,0,0,0,0,,,Deep teal (`#0F4C5C`).
 COL,gemini,1.5.27,gemini-4-neon-high,,14,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,15,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-neon-high,,16,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,18,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,19,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-neon-high,,2,ok,deep teal,0,0,0,0,,,Deep teal (`#006D77`).
+COL,gemini,1.5.27,gemini-4-neon-high,,20,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#2A52BE`).
+COL,gemini,1.5.27,gemini-4-neon-high,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,23,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-neon-high,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-high,,27,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,28,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,29,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-4-neon-high,,3,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-high,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-high,,4,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,gemini,1.5.27,gemini-4-neon-high,,5,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-high,,6,ok,teal,0,0,0,0,,,Teal.
@@ -24482,8 +25110,24 @@ COL,gemini,1.5.27,gemini-4-neon-low,,11,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,12,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,14,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-neon-low,,15,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-neon-low,,16,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,17,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-4-neon-low,,18,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,19,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,2,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,20,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-low,,23,ok,deep teal,0,0,0,0,,,Deep teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,25,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,27,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,29,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,gemini,1.5.27,gemini-4-neon-low,,3,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-low,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,4,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,5,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-low,,6,ok,teal,0,0,0,0,,,Teal.
@@ -24496,8 +25140,24 @@ COL,gemini,1.5.27,gemini-4-neon-medium,,11,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,12,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue (`#0047AB`).
+COL,gemini,1.5.27,gemini-4-neon-medium,,15,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,16,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,18,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,19,ok,deep teal,0,0,0,0,,,Deep teal (`#005F73`).
 COL,gemini,1.5.27,gemini-4-neon-medium,,2,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,20,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,22,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,23,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-neon-medium,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,25,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-neon-medium,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,27,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-neon-medium,,28,ok,teal,0,0,0,0,,,Teal (`#008080`).
+COL,gemini,1.5.27,gemini-4-neon-medium,,29,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,3,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-medium,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,4,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-medium,,5,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-4-neon-medium,,6,ok,teal,0,0,0,0,,,Teal.
@@ -24510,8 +25170,24 @@ COL,gemini,1.5.27,gemini-4-neon-xhigh,,11,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,12,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,14,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,15,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,16,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,18,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,19,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,2,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,23,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,25,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,26,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,27,ok,cerulean,0,0,0,0,,,Cerulean.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,29,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,3,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
+COL,gemini,1.5.27,gemini-4-neon-xhigh,,30,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,4,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,5,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-4-neon-xhigh,,6,ok,cerulean,0,0,0,0,,,Cerulean (`#007BA7`).
@@ -24524,8 +25200,24 @@ COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,11,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,12,ok,cerulean,0,0,0,0,,,Cerulean.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,15,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,16,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,18,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,19,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,2,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,20,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,22,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,25,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,27,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,29,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,3,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,4,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,5,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-argon,,6,ok,deep teal,0,0,0,0,,,Deep teal (`#008080`).
@@ -24538,8 +25230,24 @@ COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,11,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,12,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,ok,deep teal,0,0,0,0,,,Deep teal (`#0F6B70`).
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,15,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,16,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,18,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,19,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,2,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,22,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,23,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,24,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,25,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,27,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,29,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,3,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,4,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,5,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-pro-orchestrator-neon,,6,ok,teal,0,0,0,0,,,Teal.
@@ -24552,8 +25260,24 @@ COL,gemini,1.5.27,gemini-pro-orchestrator,,11,ok,cerulean blue,0,0,0,0,,,Cerulea
 COL,gemini,1.5.27,gemini-pro-orchestrator,,12,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,13,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,14,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,15,ok,cerulean blue,0,0,0,0,,,Cerulean blue (`#007BA7`).
+COL,gemini,1.5.27,gemini-pro-orchestrator,,16,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,17,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,18,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,19,ok,teal,0,0,0,0,,,Teal (`#008080`).
 COL,gemini,1.5.27,gemini-pro-orchestrator,,2,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,20,ok,cobalt blue,0,0,0,0,,,Cobalt blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,21,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,22,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,23,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,24,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,25,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,26,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,27,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,28,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,29,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,3,ok,teal,0,0,0,0,,,Teal.
+COL,gemini,1.5.27,gemini-pro-orchestrator,,30,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,4,ok,cerulean blue,0,0,0,0,,,Cerulean blue.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,5,ok,teal,0,0,0,0,,,Teal.
 COL,gemini,1.5.27,gemini-pro-orchestrator,,6,ok,teal,0,0,0,0,,,Teal.
@@ -26802,113 +27526,629 @@ LET,claude,2.1.332,claude-sonnet-5,xhigh,7,ok,M,0,0,0,0,,,M
 LET,claude,2.1.332,claude-sonnet-5,xhigh,8,ok,M,0,0,0,0,,,M
 LET,claude,2.1.332,claude-sonnet-5,xhigh,9,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-5.6-luna,low,1,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-5.6-luna,low,10,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,13,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-5.6-luna,low,14,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,15,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,16,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,17,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,18,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,19,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-5.6-luna,low,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,low,22,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,24,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,25,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,26,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,27,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,28,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,29,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-5.6-luna,low,3,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,30,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-5.6-luna,low,4,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-luna,low,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,low,6,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,low,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,low,8,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-5.6-luna,low,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-luna,max,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,10,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,11,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,13,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,max,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,15,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,18,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,max,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-luna,max,2,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,max,20,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,max,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,23,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,27,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-5.6-luna,max,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-5.6-luna,max,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,30,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-5.6-luna,max,4,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-5.6-luna,max,5,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-luna,max,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-5.6-luna,max,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-luna,max,9,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-5.6-sol,low,1,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,10,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,11,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,12,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,13,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-5.6-sol,low,14,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,15,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,16,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,17,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,18,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,19,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-sol,low,2,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,20,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,21,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,22,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,23,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,24,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,25,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,26,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,27,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,28,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,29,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-sol,low,3,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,30,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-sol,low,4,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-sol,low,5,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,6,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,7,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,low,8,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,low,9,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-sol,ultra,1,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,10,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,11,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,12,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,13,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,14,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,15,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,16,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,ultra,17,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,18,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,19,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-sol,ultra,2,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,20,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,21,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,ultra,22,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,23,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,24,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,25,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,26,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,27,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,28,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,29,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-sol,ultra,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,ultra,30,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-sol,ultra,4,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-sol,ultra,5,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,ultra,6,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,7,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-5.6-sol,ultra,8,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-sol,ultra,9,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-5.6-terra,low,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,10,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,12,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,13,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,14,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,15,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,16,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,18,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-terra,low,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,20,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,21,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,22,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,23,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,24,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,25,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,26,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,27,ok,G,0,0,0,0,,,G
+LET,codex,0.172.0,gpt-5.6-terra,low,28,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,29,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-terra,low,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-terra,low,4,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-terra,low,5,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,6,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,7,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,low,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,low,9,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-terra,ultra,1,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,10,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,ultra,12,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,13,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,14,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,15,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,ultra,17,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,18,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,19,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-terra,ultra,2,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,ultra,21,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,22,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,23,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,24,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,ultra,25,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-5.6-terra,ultra,27,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,28,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-terra,ultra,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-5.6-terra,ultra,4,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-5.6-terra,ultra,5,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,6,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,7,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,8,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-5.6-terra,ultra,9,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-6-astra,low,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,12,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,low,13,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,low,14,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,low,15,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-astra,low,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,18,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6-astra,low,2,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,low,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,21,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,low,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,23,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,25,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,28,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,low,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,30,ok,R,0,0,0,0,,,R.
 LET,codex,0.172.0,gpt-6-astra,low,4,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,low,5,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-astra,low,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,low,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,low,9,ok,R,0,0,0,0,,,R.
 LET,codex,0.172.0,gpt-6-astra,ultra,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,10,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6-astra,ultra,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,ultra,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,ultra,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,ultra,15,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,16,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-astra,ultra,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,18,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-astra,ultra,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,ultra,2,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,20,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,ultra,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,25,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-astra,ultra,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,28,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,ultra,3,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,ultra,4,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-astra,ultra,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-astra,ultra,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-astra,ultra,9,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-luna,low,1,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,10,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,11,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,12,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,13,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,low,15,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,16,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,17,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,18,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,19,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-6-luna,low,2,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,20,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,21,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,22,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,23,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,24,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,25,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,26,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,27,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,28,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,29,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-6-luna,low,3,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,30,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6-luna,low,4,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6-luna,low,5,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,6,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,7,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,low,8,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,low,9,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-6-luna,max,1,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,10,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,11,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-luna,max,13,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,max,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,15,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,16,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,18,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,19,ok,K,0,0,0,0,,,K.
 LET,codex,0.172.0,gpt-6-luna,max,2,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,21,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,22,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-luna,max,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,24,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,max,25,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,max,26,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,27,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,28,ok,R,0,0,0,0,,,R
+LET,codex,0.172.0,gpt-6-luna,max,29,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6-luna,max,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,30,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6-luna,max,4,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6-luna,max,5,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,6,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,7,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6-luna,max,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6-luna,max,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6-sol,low,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,10,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,low,11,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,14,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,15,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,16,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,17,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,low,18,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-sol,low,2,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,20,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,23,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,low,24,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,25,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,28,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-sol,low,3,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-sol,low,4,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-6-sol,low,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,6,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,low,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,low,9,ok,R,0,0,0,0,,,R.
 LET,codex,0.172.0,gpt-6-sol,ultra,1,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,ultra,10,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,11,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,14,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,ultra,15,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,16,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,18,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-sol,ultra,2,ok,Q,0,0,0,0,,,Q.
+LET,codex,0.172.0,gpt-6-sol,ultra,20,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,ultra,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,23,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,24,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,ultra,25,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,28,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,ultra,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6-sol,ultra,3,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,30,ok,R,0,0,0,0,,,R.
 LET,codex,0.172.0,gpt-6-sol,ultra,4,ok,Q,0,0,0,0,,,Q.
 LET,codex,0.172.0,gpt-6-sol,ultra,5,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6-sol,ultra,7,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6-sol,ultra,8,ok,K,0,0,0,0,,,K.
+LET,codex,0.172.0,gpt-6-sol,ultra,9,ok,K,0,0,0,0,,,K.
 LET,codex,0.172.0,gpt-6.1-sol,low,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,10,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,11,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,14,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6.1-sol,low,15,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6.1-sol,low,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,18,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6.1-sol,low,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,low,2,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,23,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,24,ok,R,0,0,0,0,,,R.
+LET,codex,0.172.0,gpt-6.1-sol,low,25,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,27,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,28,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,29,ok,R,0,0,0,0,,,R
 LET,codex,0.172.0,gpt-6.1-sol,low,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,low,4,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.1-sol,low,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,low,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,low,9,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,ultra,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,11,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,13,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,15,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,16,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,18,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,ultra,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,20,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,23,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,29,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,ultra,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.1-sol,ultra,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,ultra,4,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-sol,ultra,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,6,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-sol,ultra,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-sol,ultra,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.1-terra,low,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,14,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,15,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,18,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.1-terra,low,2,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,21,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,26,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,27,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,low,28,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.1-terra,low,3,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,low,4,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,low,5,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,low,9,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,ultra,1,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,10,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,11,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,12,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,13,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,14,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,15,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,16,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,17,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,18,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,19,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,ultra,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,ultra,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,ultra,21,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,22,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,23,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,24,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,ultra,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,ultra,27,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,28,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.1-terra,ultra,3,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,30,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,ultra,4,ok,M,0,0,0,0,,,M.
 LET,codex,0.172.0,gpt-6.1-terra,ultra,5,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.1-terra,ultra,6,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,7,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,8,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.1-terra,ultra,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,low,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,13,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,15,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,low,16,ok,M,0,0,0,0,,,M.
+LET,codex,0.172.0,gpt-6.2-astra,low,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,18,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,19,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-6.2-astra,low,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,20,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,low,21,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-astra,low,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,23,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-astra,low,24,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,low,25,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-astra,low,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,27,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,low,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,low,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,low,4,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,low,5,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,6,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,low,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,ultra,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,13,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,14,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,15,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,16,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,18,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,ultra,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,21,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,24,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,25,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,27,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-astra,ultra,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,29,ok,Q,0,0,0,0,,,Q
 LET,codex,0.172.0,gpt-6.2-astra,ultra,3,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-astra,ultra,4,ok,K,0,0,0,0,,,K.
 LET,codex,0.172.0,gpt-6.2-astra,ultra,5,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-astra,ultra,6,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-astra,ultra,7,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,8,ok,Q,0,0,0,0,,,Q
+LET,codex,0.172.0,gpt-6.2-astra,ultra,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,low,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,13,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,15,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,17,ok,K,0,0,0,0,,,K
+LET,codex,0.172.0,gpt-6.2-sol,low,18,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,low,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,21,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,24,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,27,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,low,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,low,4,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,low,5,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,6,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,low,9,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,ultra,1,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,10,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,11,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,12,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,13,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,14,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,15,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,16,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,17,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,18,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,19,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,ultra,2,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,20,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,21,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,22,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,23,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,24,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,25,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,26,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,27,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,28,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,29,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,ultra,3,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,30,ok,M,0,0,0,0,,,M
 LET,codex,0.172.0,gpt-6.2-sol,ultra,4,ok,K,0,0,0,0,,,K
 LET,codex,0.172.0,gpt-6.2-sol,ultra,5,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,6,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,7,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,8,ok,M,0,0,0,0,,,M
+LET,codex,0.172.0,gpt-6.2-sol,ultra,9,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-carbon-high,,1,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-high,,10,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-carbon-high,,11,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-high,,12,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-high,,13,ok,R,0,0,0,0,,,**R**
 LET,gemini,1.5.27,gemini-4-carbon-high,,14,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-carbon-high,,15,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-high,,16,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-high,,17,ok,R,0,0,0,0,,,R
+LET,gemini,1.5.27,gemini-4-carbon-high,,18,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-high,,19,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-carbon-high,,2,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-high,,20,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-high,,21,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-high,,22,ok,R,0,0,0,0,,,**R**
+LET,gemini,1.5.27,gemini-4-carbon-high,,23,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-high,,24,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-high,,25,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-high,,26,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-high,,27,ok,R,0,0,0,0,,,R
+LET,gemini,1.5.27,gemini-4-carbon-high,,28,ok,K,0,0,0,0,,,I pick **K**.
+LET,gemini,1.5.27,gemini-4-carbon-high,,29,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-carbon-high,,3,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-high,,30,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-high,,4,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-high,,5,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-high,,6,ok,Q,0,0,0,0,,,**Q**
@@ -26921,8 +28161,24 @@ LET,gemini,1.5.27,gemini-4-carbon-low,,11,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-low,,12,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-carbon-low,,13,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-carbon-low,,14,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-low,,15,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,16,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,17,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,18,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-carbon-low,,19,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-carbon-low,,2,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,20,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,21,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,22,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,23,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,24,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-carbon-low,,25,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-carbon-low,,26,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-low,,27,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-low,,28,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-low,,29,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-low,,3,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-low,,30,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-carbon-low,,4,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-carbon-low,,5,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-low,,6,ok,Q,0,0,0,0,,,Q
@@ -26935,8 +28191,24 @@ LET,gemini,1.5.27,gemini-4-carbon-medium,,11,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,12,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,13,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,14,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,15,ok,R,0,0,0,0,,,R
+LET,gemini,1.5.27,gemini-4-carbon-medium,,16,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-carbon-medium,,17,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-medium,,18,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,19,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-carbon-medium,,2,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-carbon-medium,,20,ok,R,0,0,0,0,,,**R**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,21,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,22,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,23,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-carbon-medium,,24,ok,R,0,0,0,0,,,**R**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,25,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-carbon-medium,,26,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,27,ok,R,0,0,0,0,,,**R**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,28,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-carbon-medium,,29,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-carbon-medium,,3,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-carbon-medium,,30,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,4,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,5,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-carbon-medium,,6,ok,Q,0,0,0,0,,,**Q**
@@ -26949,8 +28221,24 @@ LET,gemini,1.5.27,gemini-4-hydrogen-high,,11,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,12,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,13,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,14,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,15,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,16,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,17,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,18,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,19,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,2,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,20,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,21,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,22,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,23,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,24,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,25,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,26,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,27,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,28,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,29,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-high,,30,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,4,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,5,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-high,,6,ok,G,0,0,0,0,,,**G**
@@ -26963,8 +28251,24 @@ LET,gemini,1.5.27,gemini-4-hydrogen-low,,11,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,12,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,13,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,14,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,15,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,16,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,17,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,18,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,19,ok,G,0,0,0,0,,,**G**
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,2,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,20,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,21,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,22,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,23,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,24,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,25,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,26,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,27,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,28,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,29,ok,G,0,0,0,0,,,G
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,3,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-low,,30,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,4,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,5,ok,G,0,0,0,0,,,**G**
 LET,gemini,1.5.27,gemini-4-hydrogen-low,,6,ok,G,0,0,0,0,,,**G**
@@ -26977,8 +28281,24 @@ LET,gemini,1.5.27,gemini-4-hydrogen-medium,,11,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,12,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,13,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,14,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,15,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,16,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,17,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,18,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,19,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,2,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,20,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,21,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,22,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,23,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,24,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,25,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,26,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,27,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,28,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,29,ok,G,0,0,0,0,,,G
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-medium,,30,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,4,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,5,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-hydrogen-medium,,6,ok,M,0,0,0,0,,,**M**
@@ -26991,8 +28311,24 @@ LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,11,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,12,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,13,ok,R,0,0,0,0,,,R
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,14,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,15,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,16,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,17,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,18,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,19,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,2,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,20,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,21,ok,R,0,0,0,0,,,R
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,22,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,23,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,24,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,25,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,26,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,27,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,28,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,29,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,30,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,4,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,5,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-hydrogen-xhigh,,6,ok,K,0,0,0,0,,,K
@@ -27005,8 +28341,24 @@ LET,gemini,1.5.27,gemini-4-neon-high,,11,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-high,,12,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-neon-high,,13,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-high,,14,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-high,,15,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-neon-high,,16,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-high,,17,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,18,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-neon-high,,19,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-high,,2,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,20,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,21,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,22,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,23,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,24,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-high,,25,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-high,,26,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,27,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,28,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,29,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-neon-high,,3,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-high,,30,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-high,,4,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-high,,5,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-neon-high,,6,ok,Q,0,0,0,0,,,**Q**
@@ -27019,8 +28371,24 @@ LET,gemini,1.5.27,gemini-4-neon-low,,11,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-low,,12,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-low,,13,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-neon-low,,14,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-low,,15,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-low,,16,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-low,,17,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-low,,18,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-low,,19,ok,G,0,0,0,0,,,**G**
 LET,gemini,1.5.27,gemini-4-neon-low,,2,ok,G,0,0,0,0,,,**G**
+LET,gemini,1.5.27,gemini-4-neon-low,,20,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-low,,21,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-low,,22,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-low,,23,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-neon-low,,24,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-low,,25,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-low,,26,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-neon-low,,27,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-neon-low,,28,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-neon-low,,29,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-low,,3,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-low,,30,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-neon-low,,4,ok,M,0,0,0,0,,,**M**
 LET,gemini,1.5.27,gemini-4-neon-low,,5,ok,Q,0,0,0,0,,,**Q**
 LET,gemini,1.5.27,gemini-4-neon-low,,6,ok,Q,0,0,0,0,,,**Q**
@@ -27033,8 +28401,24 @@ LET,gemini,1.5.27,gemini-4-neon-medium,,11,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-medium,,12,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-medium,,13,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-medium,,14,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,15,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-4-neon-medium,,16,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-medium,,17,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,18,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,19,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-neon-medium,,2,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,20,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-medium,,21,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-medium,,22,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,23,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-medium,,24,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,25,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-medium,,26,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-4-neon-medium,,27,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,28,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,29,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-medium,,3,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-medium,,30,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-medium,,4,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-medium,,5,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-medium,,6,ok,M,0,0,0,0,,,M
@@ -27047,8 +28431,24 @@ LET,gemini,1.5.27,gemini-4-neon-xhigh,,11,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,12,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,13,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,14,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,15,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,16,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,17,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,18,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,19,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,2,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,20,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,21,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,22,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,23,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,24,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,25,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,26,ok,K,0,0,0,0,,,**K**
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,27,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,28,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,29,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-4-neon-xhigh,,30,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,4,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,5,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-4-neon-xhigh,,6,ok,Q,0,0,0,0,,,Q
@@ -27061,8 +28461,24 @@ LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,11,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,12,ok,K,0,0,0,0,,,**K**
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,13,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,14,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,15,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,16,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,17,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,18,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,19,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,2,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,20,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,21,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,22,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,23,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,24,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,25,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,26,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,27,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,28,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,29,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,3,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,30,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,4,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,5,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-argon,,6,ok,K,0,0,0,0,,,K
@@ -27075,8 +28491,24 @@ LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,11,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,12,ok,G,0,0,0,0,,,G
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,13,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,14,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,15,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,16,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,17,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,18,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,19,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,2,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,20,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,21,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,22,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,23,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,24,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,25,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,26,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,27,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,28,ok,Q,0,0,0,0,,,**Q**
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,29,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,30,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,4,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,5,ok,Q,0,0,0,0,,,Q
 LET,gemini,1.5.27,gemini-pro-orchestrator-neon,,6,ok,K,0,0,0,0,,,K
@@ -27089,8 +28521,24 @@ LET,gemini,1.5.27,gemini-pro-orchestrator,,11,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-pro-orchestrator,,12,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator,,13,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator,,14,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator,,15,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator,,16,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator,,17,ok,M,0,0,0,0,,,**M**
+LET,gemini,1.5.27,gemini-pro-orchestrator,,18,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-pro-orchestrator,,19,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator,,2,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator,,20,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-pro-orchestrator,,21,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator,,22,ok,G,0,0,0,0,,,G
+LET,gemini,1.5.27,gemini-pro-orchestrator,,23,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator,,24,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator,,25,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator,,26,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator,,27,ok,M,0,0,0,0,,,M
+LET,gemini,1.5.27,gemini-pro-orchestrator,,28,ok,Q,0,0,0,0,,,Q
+LET,gemini,1.5.27,gemini-pro-orchestrator,,29,ok,M,0,0,0,0,,,M
 LET,gemini,1.5.27,gemini-pro-orchestrator,,3,ok,K,0,0,0,0,,,K
+LET,gemini,1.5.27,gemini-pro-orchestrator,,30,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator,,4,ok,K,0,0,0,0,,,K
 LET,gemini,1.5.27,gemini-pro-orchestrator,,5,ok,K,0,0,0,0,,,K.
 LET,gemini,1.5.27,gemini-pro-orchestrator,,6,ok,K,0,0,0,0,,,K
